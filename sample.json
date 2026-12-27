@@ -1,0 +1,42 @@
+{
+  "version": "0.2",
+  "scope": "radar.read",
+  "rows": [
+    [
+      {
+        "code": "P",
+        "name": "西安石油大学",
+        "status": "采购意向，暂不可申",
+        "yuan": "400000",
+        "expected": "2027-01",
+        "collect": null,
+        "response": null
+      },
+      "https://ztb.xsyu.edu.cn/info/1202/7087.htm"
+    ],
+    [
+      {
+        "code": "X",
+        "name": "西安理工大学净化改造",
+        "status": "正式公告，施工资质待核",
+        "yuan": "142597.14",
+        "expected": null,
+        "collect": "2026-12-29",
+        "response": "2027-01-05 09:00"
+      },
+      "https://zczb.xaut.edu.cn/info/1132/3717.htm"
+    ],
+    [
+      {
+        "code": "P",
+        "name": "西安石油大学",
+        "status": "采购意向，暂不可申",
+        "yuan": "400000",
+        "expected": "2027-01",
+        "collect": null,
+        "response": null
+      },
+      "https://www.ccgp-shaanxi.gov.cn/freecms/site/shaanxi/ggxx/info/2026/8a69c127a1a4913b01a2401cdc533e3a.html?noticeId=b361d056-efbd-11f1-8063-08c0eb20c666&noticeType=59"
+    ]
+  ]
+}
